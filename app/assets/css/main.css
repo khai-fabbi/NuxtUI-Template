@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@source "../../../content/**/*";
+
+:root {
+  --ui-primary: var(--ui-color-primary-500);
+  --ui-text: var(--ui-color-neutral-950);
+  --ui-muted: var(--ui-color-neutral-500);
+  --ui-header-height: 80px;
+}
+.dark {
+  --ui-text: var(--ui-color-neutral-50);
+}
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+
+  --ui-color-primary-500: #1B8FF3;
+
+  --ui-color-neutral-950: #0F1A2A
+  --ui-color-neutral-900: #101C2D;
+  --ui-color-neutral-700: #0F1A2A;
+  --ui-color-neutral-600: #64748B;
+  --ui-color-neutral-500: #94A3B8;
+  --ui-color-neutral-400: #CBD4E1;
+  --ui-color-neutral-300: #E2E8F0;
+  --ui-color-neutral-200: #F6F8FC;
+  --ui-color-neutral-100: #FDFDFD;
+}
+html,body {
+  scroll-behavior: smooth;
+}
